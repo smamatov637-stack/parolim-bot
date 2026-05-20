@@ -6,7 +6,7 @@ from aiogram.filters import Command
 from aiogram.types import Message, ReplyKeyboardMarkup, KeyboardButton
 
 # --- SOZLAMALAR ---
-BOT_TOKEN = "8719379849:AAEE_h2-S5UU70Gq1y4QKg9juGFgl8rEm7Y"
+BOT_TOKEN = "8719379849:AAHtlzoBXdP6BKWtgE5c6dfjDIpsBTA2B8I"
 ADMIN_ID = 8505118420 
 
 bot = Bot(token=BOT_TOKEN)
